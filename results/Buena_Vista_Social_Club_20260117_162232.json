@@ -1,0 +1,18 @@
+{
+  "show": "Buena Vista Social Club",
+  "timestamp": "2026-01-17 16:22:31",
+  "url": "https://broadwaydirect.com/show/buena-vista-social-club/",
+  "status": "available",
+  "available_dates_times": [
+    {
+      "date": "2025-02-21",
+      "time": "Time not specified",
+      "available": true
+    }
+  ],
+  "total_date_time_slots": 1,
+  "price_levels": null,
+  "sections": null,
+  "seat_count_estimate": null,
+  "screenshot": "screenshots/Buena_Vista_Social_Club_20260117_162231.png"
+}
